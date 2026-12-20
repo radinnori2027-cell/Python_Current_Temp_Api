@@ -1,0 +1,2 @@
+# Python_Current_Temp_Api
+a client to gather temperature data from different service providers over api
